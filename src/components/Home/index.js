@@ -51,13 +51,13 @@ class Home extends Component {
   }
 
   renderLoader = () => (
-    <div className="loader-container" data-testid="loader">
+    <div className="loader-container">
       <Loader type="Oval" color="#ffffff" height={50} />
     </div>
   )
 
   render() {
-    const {isLoading} = this.state 
+    const {isLoading} = this.state
 
     return (
       <div className="home-route-container">
